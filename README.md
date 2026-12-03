@@ -70,6 +70,7 @@ A collection of LeetCode questions . - Created using [LeetHub v2](https://github
 | [1091-shortest-path-in-binary-matrix](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1219-path-with-maximum-gold](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/1219-path-with-maximum-gold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1480-running-sum-of-1d-array](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1631-path-with-minimum-effort](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/1631-path-with-minimum-effort) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -425,6 +426,7 @@ A collection of LeetCode questions . - Created using [LeetHub v2](https://github
 | [0209-minimum-size-subarray-sum](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1480-running-sum-of-1d-array](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/3364-minimum-positive-sum-subarray) |
 ## Greedy
