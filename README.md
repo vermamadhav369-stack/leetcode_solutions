@@ -170,6 +170,7 @@ A collection of LeetCode questions . - Created using [LeetHub v2](https://github
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0062-unique-paths) |
