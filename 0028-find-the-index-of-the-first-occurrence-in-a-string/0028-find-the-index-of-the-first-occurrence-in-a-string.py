@@ -1,8 +1,8 @@
 class Solution:
     def strStr(self, haystack: str, needle: str) -> int:
         
-        n = len(haystack) #9
-        m = len(needle) #3
+        n = len(haystack) 
+        m = len(needle) 
 
         for i in range(n - m + 1):
             for j in range(m):
