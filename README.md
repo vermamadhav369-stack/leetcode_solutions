@@ -99,6 +99,7 @@ A collection of LeetCode questions . - Created using [LeetHub v2](https://github
 | [0217-contains-duplicate](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0383-ransom-note) |
@@ -292,6 +293,7 @@ A collection of LeetCode questions . - Created using [LeetHub v2](https://github
 | [0058-length-of-last-word](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0058-length-of-last-word) |
 | [0126-word-ladder-ii](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0127-word-ladder) |
+| [0290-word-pattern](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/vermamadhav369-stack/leetcode_solutions/tree/master/0389-find-the-difference) |
